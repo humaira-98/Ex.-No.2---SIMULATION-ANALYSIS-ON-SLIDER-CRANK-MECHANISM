@@ -27,7 +27,7 @@
 
 ## Output
 <img width="1917" height="806" alt="image" src="https://github.com/user-attachments/assets/72dbcc8c-3587-4fc1-8c05-9f5d2632e657" />
-<img width="1906" height="810" alt="image" src="https://github.com/user-attachments/assets/51192720-7a86-4843-923c-3cff2704f262" />
+<img width="1906" height="810" alt="image" src="https://github.com/user-attachments/assets/51192720-7a86-4843-923c-3cff2704f262" /> 
 
 
 ### Name: Humaira A
